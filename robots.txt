@@ -1,0 +1,3 @@
+# Autoria: Julio Evola 2026
+User-agent: *
+Disallow: /
